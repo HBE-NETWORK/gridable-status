@@ -1,8 +1,5 @@
 {"targets":[{"key":"console","name":"Console and its database"},{"key":"site","name":"Website"},{"key":"signin","name":"Sign-in service"}],
 "entries":[
-{"at":"2026-11-10T11:51:13.851Z","checks":{"console":{"s":"up","c":200,"ms":392},"site":{"s":"up","c":200,"ms":311},"signin":{"s":"up","c":200,"ms":361}}},
-{"at":"2026-11-10T19:21:17.629Z","checks":{"console":{"s":"up","c":200,"ms":547},"site":{"s":"up","c":200,"ms":252},"signin":{"s":"up","c":200,"ms":234}}},
-{"at":"2026-11-11T00:09:54.312Z","checks":{"console":{"s":"up","c":200,"ms":251},"site":{"s":"up","c":200,"ms":146},"signin":{"s":"up","c":200,"ms":201}}},
 {"at":"2026-11-11T06:17:11.869Z","checks":{"console":{"s":"up","c":200,"ms":441},"site":{"s":"up","c":200,"ms":171},"signin":{"s":"up","c":200,"ms":215}}},
 {"at":"2026-11-11T14:33:54.119Z","checks":{"console":{"s":"up","c":200,"ms":432},"site":{"s":"up","c":200,"ms":341},"signin":{"s":"up","c":200,"ms":369}}},
 {"at":"2026-11-11T21:31:36.279Z","checks":{"console":{"s":"up","c":200,"ms":721},"site":{"s":"up","c":200,"ms":166},"signin":{"s":"up","c":200,"ms":309}}},
@@ -88,5 +85,6 @@
 {"at":"2026-12-08T22:32:05.800Z","checks":{"console":{"s":"up","c":200,"ms":418},"site":{"s":"up","c":200,"ms":337},"signin":{"s":"up","c":200,"ms":406}}},
 {"at":"2026-12-09T07:06:24.413Z","checks":{"console":{"s":"up","c":200,"ms":542},"site":{"s":"up","c":200,"ms":188},"signin":{"s":"up","c":200,"ms":240}}},
 {"at":"2026-12-09T22:22:22.501Z","checks":{"console":{"s":"up","c":200,"ms":377},"site":{"s":"up","c":200,"ms":295},"signin":{"s":"up","c":200,"ms":319}}},
-{"at":"2026-12-10T10:38:22.459Z","checks":{"console":{"s":"up","c":200,"ms":643},"site":{"s":"up","c":200,"ms":152},"signin":{"s":"up","c":200,"ms":224}}}
+{"at":"2026-12-10T10:38:22.459Z","checks":{"console":{"s":"up","c":200,"ms":643},"site":{"s":"up","c":200,"ms":152},"signin":{"s":"up","c":200,"ms":224}}},
+{"at":"2026-12-11T03:51:28.194Z","checks":{"console":{"s":"up","c":200,"ms":419},"site":{"s":"up","c":200,"ms":283},"signin":{"s":"up","c":200,"ms":374}}}
 ]}
