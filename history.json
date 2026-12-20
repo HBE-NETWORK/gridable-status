@@ -1,6 +1,5 @@
 {"targets":[{"key":"console","name":"Console and its database"},{"key":"site","name":"Website"},{"key":"signin","name":"Sign-in service"}],
 "entries":[
-{"at":"2026-11-20T12:52:19.705Z","checks":{"console":{"s":"up","c":200,"ms":533},"site":{"s":"up","c":200,"ms":165},"signin":{"s":"up","c":200,"ms":213}}},
 {"at":"2026-11-20T20:55:23.660Z","checks":{"console":{"s":"up","c":200,"ms":402},"site":{"s":"up","c":200,"ms":343},"signin":{"s":"up","c":200,"ms":360}}},
 {"at":"2026-11-21T01:58:42.338Z","checks":{"console":{"s":"up","c":200,"ms":866},"site":{"s":"up","c":200,"ms":186},"signin":{"s":"up","c":200,"ms":314}}},
 {"at":"2026-11-21T09:34:35.257Z","checks":{"console":{"s":"up","c":200,"ms":687},"site":{"s":"up","c":200,"ms":179},"signin":{"s":"up","c":200,"ms":329}}},
@@ -80,5 +79,6 @@
 {"at":"2026-12-19T20:53:54.678Z","checks":{"console":{"s":"up","c":200,"ms":580},"site":{"s":"up","c":200,"ms":173},"signin":{"s":"up","c":200,"ms":245}}},
 {"at":"2026-12-19T23:43:44.275Z","checks":{"console":{"s":"up","c":200,"ms":678},"site":{"s":"up","c":200,"ms":153},"signin":{"s":"up","c":200,"ms":163}}},
 {"at":"2026-12-20T02:26:01.575Z","checks":{"console":{"s":"up","c":200,"ms":768},"site":{"s":"up","c":200,"ms":246},"signin":{"s":"up","c":200,"ms":376}}},
-{"at":"2026-12-20T08:36:34.356Z","checks":{"console":{"s":"up","c":200,"ms":508},"site":{"s":"up","c":200,"ms":237},"signin":{"s":"up","c":200,"ms":952}}}
+{"at":"2026-12-20T08:36:34.356Z","checks":{"console":{"s":"up","c":200,"ms":508},"site":{"s":"up","c":200,"ms":237},"signin":{"s":"up","c":200,"ms":952}}},
+{"at":"2026-12-20T14:48:39.709Z","checks":{"console":{"s":"up","c":200,"ms":239},"site":{"s":"up","c":200,"ms":185},"signin":{"s":"up","c":200,"ms":219}}}
 ]}
